@@ -1,0 +1,115 @@
+# History Scrub Plan
+
+This document lists commits and files where the aggressive secret pattern scan found matches. This is a non-destructive plan: no history rewrite is performed yet.
+
+Steps performed:
+- Aggressive scan for common secret patterns across all commits was run and saved to /tmp/git_history_secrets.txt
+- This plan extracts unique commit hashes and file paths that matched.
+
+## Summary
+
+The raw scan file: /tmp/git_history_secrets.txt
+
+Below are the unique commits and files that matched the patterns. Review each and decide whether the content is a real secret or safe placeholder (e.g., .env.example or docs placeholders). For real secrets, rotate immediately and then plan a history rewrite.
+
+## Affected commits and files (commit file)
+
+00a0b802020fcc8647335f148fbed5bc23a33430  00a0b802020fcc8647335f148fbed5bc23a33430
+02e45cc34e38e2a04ef53b1e1cfe640e2d5bf02f  02e45cc34e38e2a04ef53b1e1cfe640e2d5bf02f
+098eec018af619b4936c88459569176dceaec62a  098eec018af619b4936c88459569176dceaec62a
+16e7c0282b2859f10923e9d9cc42c3be2a0e05a2  16e7c0282b2859f10923e9d9cc42c3be2a0e05a2
+19dbb08b436ef1a6d17f95bafafee9164bbc6fb0  19dbb08b436ef1a6d17f95bafafee9164bbc6fb0
+1a99d8fca3a8245f9d084630ee40fdeee9d2a0dc  1a99d8fca3a8245f9d084630ee40fdeee9d2a0dc
+1d0013da46cb6465405b73c89816942ac8a5dda5  1d0013da46cb6465405b73c89816942ac8a5dda5
+23052fbcd8139bbe0cb50ca4b0e39ed9ec8d1f2a  23052fbcd8139bbe0cb50ca4b0e39ed9ec8d1f2a
+26b34bcfb1ff4b373517d0d578c0601fc466fc28  26b34bcfb1ff4b373517d0d578c0601fc466fc28
+2956e1c8d4196b99c297dcdc88309b28be2f5773  2956e1c8d4196b99c297dcdc88309b28be2f5773
+295bf7f4caacfb7aaa239d04da3f32bfa35c7269  295bf7f4caacfb7aaa239d04da3f32bfa35c7269
+2e890015918ab712935cc80c8821704cc20d0e3f  2e890015918ab712935cc80c8821704cc20d0e3f
+2fb55f2f6a0536c1f7aaadf88dcc44ba7cc779df  2fb55f2f6a0536c1f7aaadf88dcc44ba7cc779df
+3a7c575e72d3bdbcd45498e5bdf941cc918dc1fa  3a7c575e72d3bdbcd45498e5bdf941cc918dc1fa
+3b0f7ba7a5d0a3baa2d0956d6084b086abd97869  3b0f7ba7a5d0a3baa2d0956d6084b086abd97869
+3d08883ad0f80b5e2f563955d3fc2c3b8e35a043  3d08883ad0f80b5e2f563955d3fc2c3b8e35a043
+3f256a12dae294c7f47c0104a538e71e6182b5de  3f256a12dae294c7f47c0104a538e71e6182b5de
+415b1851b29ee6157457526db6c1b18a85c9b1d5  415b1851b29ee6157457526db6c1b18a85c9b1d5
+4372ef4f5edfcf6194e66d853bd88b63bd7e7e38  4372ef4f5edfcf6194e66d853bd88b63bd7e7e38
+452bb09d88e10d867fffe631a60cfdd95e4f0cae  452bb09d88e10d867fffe631a60cfdd95e4f0cae
+489c55421c169e576f557871a92a410baff661e0  489c55421c169e576f557871a92a410baff661e0
+4a70f8ba92cf026fa79e78d46470712e6c4e191c  4a70f8ba92cf026fa79e78d46470712e6c4e191c
+4b79fcbbce20c5b77e52b9d34ba15bb7598bdbea  4b79fcbbce20c5b77e52b9d34ba15bb7598bdbea
+4b9444317a2f2b3a7db334127f41b187de54f05c  4b9444317a2f2b3a7db334127f41b187de54f05c
+58d3a3138caeb12ff0422ced3f067e0ff2e357ac  58d3a3138caeb12ff0422ced3f067e0ff2e357ac
+65b97cdc6d4ca26a09b011d5500cf7d03ac6ff48  65b97cdc6d4ca26a09b011d5500cf7d03ac6ff48
+6bebc32f1daf5921646da4bc952eae73a276a6ff  6bebc32f1daf5921646da4bc952eae73a276a6ff
+6df089d8292bf91d8f2d56fe1ff842bb716173de  6df089d8292bf91d8f2d56fe1ff842bb716173de
+6fe3096534095503fee07752e3f22db06300472a  6fe3096534095503fee07752e3f22db06300472a
+70833e9ce5f9ed8391b49d648b568a69785dbc88  70833e9ce5f9ed8391b49d648b568a69785dbc88
+714842e728999cfc12680632d7288cb43d0ca589  714842e728999cfc12680632d7288cb43d0ca589
+724fe239253ed802a15fe3158a10287baf2e4761  724fe239253ed802a15fe3158a10287baf2e4761
+733866ae9524bdb05ffeb4351cf9242d56a4dc34  733866ae9524bdb05ffeb4351cf9242d56a4dc34
+7d66318c7fc276e4982b22a31eb166d13044cef4  7d66318c7fc276e4982b22a31eb166d13044cef4
+801b7b862891a3880baf79da1bbc6b8527d1103e  801b7b862891a3880baf79da1bbc6b8527d1103e
+824182f9c58c22e89603dcaa886fb221260e5113  824182f9c58c22e89603dcaa886fb221260e5113
+83f460f14d082f355605b6ff3af2e0ba3087518b  83f460f14d082f355605b6ff3af2e0ba3087518b
+8bc9626f292612db9ab25b24aee5e82edecf8f3e  8bc9626f292612db9ab25b24aee5e82edecf8f3e
+92e93557ce98b5ba114addaf9019cf1095ed1239  92e93557ce98b5ba114addaf9019cf1095ed1239
+9ca973aaa8558ba0e73157723aa8902991872387  9ca973aaa8558ba0e73157723aa8902991872387
+ad32b335de9fedd8e6d3ee787025befde65ebf89  ad32b335de9fedd8e6d3ee787025befde65ebf89
+aedf72a1e6f9823b18eed9f98a963798621f5df1  aedf72a1e6f9823b18eed9f98a963798621f5df1
+b03b13b21f834f66591a1972fbb8f8aa7c35e650  b03b13b21f834f66591a1972fbb8f8aa7c35e650
+b06b8a19c98803adf5710b78cdd937b68abac337  b06b8a19c98803adf5710b78cdd937b68abac337
+b3953186f441d6bc0e155f71a0e8b52d6f0230b6  b3953186f441d6bc0e155f71a0e8b52d6f0230b6
+b7e22dd11cf31f0370808d18fd73f6e17a8b4b80  b7e22dd11cf31f0370808d18fd73f6e17a8b4b80
+b9ad943a80b797adc17c461519f260137b4e134d  b9ad943a80b797adc17c461519f260137b4e134d
+c0badf8dc8f4a2d420d20948f48e571f95fe5ad0  c0badf8dc8f4a2d420d20948f48e571f95fe5ad0
+c0edba8139a9455f3e989a97cc77d5190727be76  c0edba8139a9455f3e989a97cc77d5190727be76
+c1dd3ce8d356f6ef858d24d5a68e68f112a5483a  c1dd3ce8d356f6ef858d24d5a68e68f112a5483a
+c2cc6c8196c4efb01a7b10811ffcbb829b167255  c2cc6c8196c4efb01a7b10811ffcbb829b167255
+cb402e2d4767b93e078b6b86f0c20ff58429ac38  cb402e2d4767b93e078b6b86f0c20ff58429ac38
+d38574fcdcb513dea227e9cdc88708ac8323e1f5  d38574fcdcb513dea227e9cdc88708ac8323e1f5
+d41913e6f70fb068d9503e688b63ffeb3e68b718  d41913e6f70fb068d9503e688b63ffeb3e68b718
+d793c1c5391924627a3051f7816eacf4e1df39c5  d793c1c5391924627a3051f7816eacf4e1df39c5
+dac4a1c90c3d779123854b3dcde8645b20e06acb  dac4a1c90c3d779123854b3dcde8645b20e06acb
+dc0a242239944384b05a1f328141d9037c3cd670  dc0a242239944384b05a1f328141d9037c3cd670
+e267c1fb142f1c94b0787d92acdea4a1914137f9  e267c1fb142f1c94b0787d92acdea4a1914137f9
+e2a74be221ed70f64365d2ab74950b3ce7005f7d  e2a74be221ed70f64365d2ab74950b3ce7005f7d
+e7c418f5cbf36ed15985f23e3ba626477a819416  e7c418f5cbf36ed15985f23e3ba626477a819416
+ebb2e6f65ea95f31345eda9e00acda21ebce709a  ebb2e6f65ea95f31345eda9e00acda21ebce709a
+edc361299c74718d01c4f3b812d582a26cd93737  edc361299c74718d01c4f3b812d582a26cd93737
+f1b52dadaa3770fc2989bc5524acebd31a068564  f1b52dadaa3770fc2989bc5524acebd31a068564
+f5ce7fbc5743f57994faaf4c9c4d4272830ce947  f5ce7fbc5743f57994faaf4c9c4d4272830ce947
+f9c29d7fd017a2b409febe5712602f94f7390ed7  f9c29d7fd017a2b409febe5712602f94f7390ed7
+fb1fd9f3ef2bf26ce6a5fee16ceebcc322a24c77  fb1fd9f3ef2bf26ce6a5fee16ceebcc322a24c77
+
+## Recommended non-destructive workflow
+
+1. For each affected secret that is confirmed to be real (not placeholder):
+   - Rotate the secret in the provider (Supabase, API, DB) immediately.
+   - Update any running environments with the new secret (staging/production) and verify.
+2. Prepare a history rewrite plan (choose one tool):
+   - git-filter-repo (recommended):
+     - Install: pip install git-filter-repo
+     - Example to remove a file or content pattern:
+       git clone --mirror <repo-url> repo.git
+       cd repo.git
+       git filter-repo --invert-paths --paths "path/to/file" --replace-text replacements.txt
+     - Use replacements.txt to replace secret strings with placeholders if needed.
+   - BFG Repo-Cleaner (alternative):
+     - java -jar bfg.jar --delete-files <FILENAME> repo.git
+
+3. Verify rewritten history locally, push with --force to remote repos, and coordinate with collaborators (they must re-clone).
+
+## Recommended commands to produce a preview list of commits to rewrite
+
+- To list commits that touch a path:
+  git log --pretty=oneline -- path/to/file
+
+- To show the blob contents for a given commit and path:
+  git show <commit>:path/to/file
+
+## Safety notes
+
+- Rewriting history is destructive for collaborators. Communicate and schedule maintenance windows.
+- Always backup (git clone --mirror) before attempting any rewrite.
+- Prefer rotating secrets first, since that mitigates immediate risks even if history still contains old values.
+
